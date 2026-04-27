@@ -82,9 +82,9 @@ Prompt your AI tool:
 
 | | Your notes |
 |---|---|
-| One thing AI did well | |
-| One thing AI got wrong or missed | |
-| Did AI's test pass without changes? | Yes / No / Needed edits |
+| One thing AI did well |I was verifying steps that I wasn't sure about, so when I found the bug, I was verifying if this is the bug and if they way I ws thinking solving is correct and then it would provide feedback such; phrase it like this so that it is clear etc|
+| One thing AI got wrong or missed |It was not sure what number the issue was so sometimes the feedback was confusing |
+| Did AI's test pass without changes? | Yes |
 
 ---
 
